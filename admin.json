@@ -1,0 +1,61 @@
+{
+  "updated": "2026-12-25",
+  "referrals": [
+    {
+      "name": "Rahul",
+      "link": "https://novastream.example.com/?ref=rahul",
+      "today": { "views": 1240, "earning": 1.86 },
+      "week": { "views": 9480, "earning": 14.22 },
+      "total": { "views": 48620, "earning": 72.93 }
+    },
+    {
+      "name": "Priya",
+      "link": "https://novastream.example.com/?ref=priya",
+      "today": { "views": 860, "earning": 1.29 },
+      "week": { "views": 6120, "earning": 9.18 },
+      "total": { "views": 31240, "earning": 46.86 }
+    },
+    {
+      "name": "Amit",
+      "link": "https://novastream.example.com/?ref=amit",
+      "today": { "views": 2450, "earning": 3.68 },
+      "week": { "views": 15780, "earning": 23.67 },
+      "total": { "views": 88340, "earning": 132.51 }
+    },
+    {
+      "name": "Sonia",
+      "link": "https://novastream.example.com/?ref=sonia",
+      "today": { "views": 415, "earning": 0.62 },
+      "week": { "views": 2930, "earning": 4.40 },
+      "total": { "views": 12560, "earning": 18.84 }
+    },
+    {
+      "name": "Vikram",
+      "link": "https://novastream.example.com/?ref=vikram",
+      "today": { "views": 1830, "earning": 2.75 },
+      "week": { "views": 11260, "earning": 16.89 },
+      "total": { "views": 57190, "earning": 85.79 }
+    },
+    {
+      "name": "Neha",
+      "link": "https://novastream.example.com/?ref=neha",
+      "today": { "views": 620, "earning": 0.93 },
+      "week": { "views": 4540, "earning": 6.81 },
+      "total": { "views": 19870, "earning": 29.81 }
+    },
+    {
+      "name": "Arjun",
+      "link": "https://novastream.example.com/?ref=arjun",
+      "today": { "views": 3120, "earning": 4.68 },
+      "week": { "views": 21340, "earning": 32.01 },
+      "total": { "views": 102450, "earning": 153.68 }
+    },
+    {
+      "name": "Kavya",
+      "link": "https://novastream.example.com/?ref=kavya",
+      "today": { "views": 980, "earning": 1.47 },
+      "week": { "views": 7240, "earning": 10.86 },
+      "total": { "views": 39580, "earning": 59.37 }
+    }
+  ]
+}

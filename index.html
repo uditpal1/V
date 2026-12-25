@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>NovaStream — Watch Videos Online</title>
+  <meta name="description" content="NovaStream is a fast, lightweight video feed. Watch the latest videos — no sign-up, fully serverless, served straight from videos.json." />
+  <meta name="theme-color" content="#0a0a0d" />
+  <meta property="og:title" content="NovaStream — Watch Videos Online" />
+  <meta property="og:description" content="Watch the latest videos — no sign-up required." />
+  <meta property="og:type" content="website" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#top" aria-label="NovaStream — back to top">
+        <img class="brand-logo" src="assets/logo.svg" alt="" width="30" height="30" />
+        <span class="brand-name">Nova<span class="brand-accent">Stream</span></span>
+      </a>
+
+      <div class="search-wrap" role="search">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.8-3.8"></path>
+        </svg>
+        <input id="searchInput" type="text" placeholder="Search videos…" autocomplete="off" spellcheck="false"
+               enterkeyhint="search" aria-label="Search videos by title" />
+        <button id="clearSearch" class="clear-btn" type="button" aria-label="Clear search" hidden>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l14 14M19 5L5 19"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+  </header>
+
+  <main class="container">
+
+    <!-- Loading skeletons shown until videos.json is fetched -->
+    <div id="skeleton" class="feed" aria-hidden="true">
+      <div class="skel-card">
+        <div class="skel-thumb"></div>
+        <div class="skel-line" style="width:88%"></div>
+        <div class="skel-line" style="width:42%"></div>
+      </div>
+      <div class="skel-card">
+        <div class="skel-thumb"></div>
+        <div class="skel-line" style="width:70%"></div>
+        <div class="skel-line" style="width:36%"></div>
+      </div>
+      <div class="skel-card">
+        <div class="skel-thumb"></div>
+        <div class="skel-line" style="width:94%"></div>
+        <div class="skel-line" style="width:50%"></div>
+      </div>
+    </div>
+
+    <!-- Video feed: cards are created entirely from videos.json by script.js -->
+    <div id="feed" class="feed" hidden></div>
+
+    <!-- No search results -->
+    <div id="emptyState" class="state-box" hidden>
+      <div class="state-icon" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.8-3.8"></path>
+        </svg>
+      </div>
+      <h2>No videos found</h2>
+      <p id="emptyHint">Try a different search term.</p>
+      <button id="emptyReset" class="btn btn-primary" type="button">Clear search</button>
+    </div>
+
+    <!-- videos.json could not be loaded -->
+    <div id="errorState" class="state-box" hidden>
+      <div class="state-icon" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 8v5"></path>
+          <path d="M12 16.5v.5"></path>
+          <path d="M10.3 3.9 2.8 17a2 2 0 0 0 1.7 3h15a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path>
+        </svg>
+      </div>
+      <h2>Couldn't load videos</h2>
+      <p>The file <code>videos.json</code> could not be fetched. Check your connection, then try again.</p>
+      <button id="retryBtn" class="btn btn-primary" type="button">Try again</button>
+    </div>
+
+    <div class="load-more-wrap" id="loadMoreWrap" hidden>
+      <button id="loadMore" class="btn btn-ghost" type="button">Load More</button>
+      <p class="feed-count" id="feedCount"></p>
+    </div>
+
+    <div id="endDivider" class="end-divider" hidden><span>You've reached the end</span></div>
+
+    <!-- Sentinel watched by IntersectionObserver for infinite scrolling -->
+    <div id="feedEnd" aria-hidden="true"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>NovaStream &middot; a fully static, serverless video feed &middot; data comes from <code>videos.json</code></p>
+      <button id="resetAll" class="link-btn" type="button" title="Reset the two-stage click state of every video">Reset all click states</button>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

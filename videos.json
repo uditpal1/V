@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "title": "Midnight City - A Cinematic Night Walk in 4K",
+    "thumbnail": "https://picsum.photos/seed/nova-01/640/360",
+    "duration": "12:45",
+    "views": 1284753,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/1.m3u8"
+  },
+  {
+    "id": 2,
+    "title": "Lo-Fi Beats to Chill & Study To",
+    "thumbnail": "https://picsum.photos/seed/nova-02/640/360",
+    "duration": "48:12",
+    "views": 354,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://cdn.example.com/videos/2.mp4"
+  },
+  {
+    "id": 3,
+    "title": "Top 10 Goals of the Week",
+    "thumbnail": "https://picsum.photos/seed/nova-03/640/360",
+    "duration": "08:30",
+    "views": 88421,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/3.m3u8"
+  },
+  {
+    "id": 4,
+    "title": "10 JavaScript Tips That Make You a Better Developer",
+    "thumbnail": "https://picsum.photos/seed/nova-04/640/360",
+    "duration": "14:22",
+    "views": 12750,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://cdn.example.com/videos/4.mp4"
+  },
+  {
+    "id": 5,
+    "title": "The Evolution of the Smartphone - 2000 to 2026",
+    "thumbnail": "https://picsum.photos/seed/nova-05/640/360",
+    "duration": "18:05",
+    "views": 24512,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/5.m3u8"
+  },
+  {
+    "id": 6,
+    "title": "Deep Focus - 1 Hour of Ambient Soundscapes",
+    "thumbnail": "https://picsum.photos/seed/nova-06/640/360",
+    "duration": "58:33",
+    "views": 52341,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://mega.nz/file/example-6"
+  },
+  {
+    "id": 7,
+    "title": "Bangkok Street Food Tour - Night Market Edition",
+    "thumbnail": "https://picsum.photos/seed/nova-07/640/360",
+    "duration": "16:38",
+    "views": 9043,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://cdn.example.com/videos/7.mp4"
+  },
+  {
+    "id": 8,
+    "title": "Speedrun World Record Attempt - Full Run, No Commentary",
+    "thumbnail": "https://picsum.photos/seed/nova-08/640/360",
+    "duration": "22:14",
+    "views": 7712,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/8.m3u8"
+  },
+  {
+    "id": 9,
+    "title": "How HLS Video Streaming Actually Works",
+    "thumbnail": "https://picsum.photos/seed/nova-09/640/360",
+    "duration": "09:51",
+    "views": 15392,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://cdn.example.com/videos/9.mp4"
+  },
+  {
+    "id": 10,
+    "title": "Acoustic Session - Live from the Warehouse",
+    "thumbnail": "https://picsum.photos/seed/nova-10/640/360",
+    "duration": "12:03",
+    "views": 48210,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/10.m3u8"
+  },
+  {
+    "id": 11,
+    "title": "Restoring a 1998 Game Console - Full Teardown",
+    "thumbnail": "https://picsum.photos/seed/nova-11/640/360",
+    "duration": "27:44",
+    "views": 24819,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://mega.nz/file/example-11"
+  },
+  {
+    "id": 12,
+    "title": "Chess Openings Explained - The Italian Game",
+    "thumbnail": "https://picsum.photos/seed/nova-12/640/360",
+    "duration": "15:29",
+    "views": 6120,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://cdn.example.com/videos/12.mp4"
+  },
+  {
+    "id": 13,
+    "title": "Marathon Training - Week 12 Check-In",
+    "thumbnail": "https://picsum.photos/seed/nova-13/640/360",
+    "duration": "11:26",
+    "views": 8842,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/13.m3u8"
+  },
+  {
+    "id": 14,
+    "title": "One-Pan Dinners in 15 Minutes",
+    "thumbnail": "https://picsum.photos/seed/nova-14/640/360",
+    "duration": "10:02",
+    "views": 4521,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://cdn.example.com/videos/14.mp4"
+  },
+  {
+    "id": 15,
+    "title": "December Movie Trailer Recap - Everything Coming Soon",
+    "thumbnail": "https://picsum.photos/seed/nova-15/640/360",
+    "duration": "06:47",
+    "views": 90241,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/15.m3u8"
+  },
+  {
+    "id": 16,
+    "title": "The Weekend News Digest",
+    "thumbnail": "https://picsum.photos/seed/nova-16/640/360",
+    "duration": "13:20",
+    "views": 12873,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://mega.nz/file/example-16"
+  },
+  {
+    "id": 17,
+    "title": "Iceland From Above - 4K Drone Film",
+    "thumbnail": "https://picsum.photos/seed/nova-17/640/360",
+    "duration": "20:31",
+    "views": 3512,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://cdn.example.com/videos/17.mp4"
+  },
+  {
+    "id": 18,
+    "title": "Why Dark Mode Is Everywhere",
+    "thumbnail": "https://picsum.photos/seed/nova-18/640/360",
+    "duration": "07:58",
+    "views": 44207,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/18.m3u8"
+  },
+  {
+    "id": 19,
+    "title": "Comedy Shorts Compilation #42",
+    "thumbnail": "https://picsum.photos/seed/nova-19/640/360",
+    "duration": "18:59",
+    "views": 6918,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://cdn.example.com/videos/19.mp4"
+  },
+  {
+    "id": 20,
+    "title": "Chopin Nocturne - Practice Room Session",
+    "thumbnail": "https://picsum.photos/seed/nova-20/640/360",
+    "duration": "09:14",
+    "views": 8215,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/20.m3u8"
+  },
+  {
+    "id": 21,
+    "title": "5 Language-Learning Habits That Actually Work",
+    "thumbnail": "https://picsum.photos/seed/nova-21/640/360",
+    "duration": "11:37",
+    "views": 4753,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://cdn.example.com/videos/21.mp4"
+  },
+  {
+    "id": 22,
+    "title": "Building a Home Studio on a Budget",
+    "thumbnail": "https://picsum.photos/seed/nova-22/640/360",
+    "duration": "24:06",
+    "views": 61032,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/22.m3u8"
+  },
+  {
+    "id": 23,
+    "title": "Football Tactics - The High Press Explained",
+    "thumbnail": "https://picsum.photos/seed/nova-23/640/360",
+    "duration": "12:50",
+    "views": 15684,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://cdn.example.com/videos/23.mp4"
+  },
+  {
+    "id": 24,
+    "title": "Sunrise Trail Hike - The Full Route",
+    "thumbnail": "https://picsum.photos/seed/nova-24/640/360",
+    "duration": "15:08",
+    "views": 2917,
+    "ad_url": "https://example-advertiser.com/promo",
+    "video_url": "https://example.com/stream/24.m3u8"
+  }
+]

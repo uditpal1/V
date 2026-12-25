@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Admin — Referral Earnings · NovaStream</title>
+  <meta name="description" content="Referral dashboard: views and US-dollar earnings per referral link, with Today / This Week / All Time tabs — all loaded directly from admin.json." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0a0a0d" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body id="top">
+
+  <header class="a-header">
+    <div class="container a-header-row">
+      <a class="brand" href="index.html" aria-label="NovaStream — back to the video feed">
+        <img class="brand-logo" src="assets/logo.svg" alt="" width="28" height="28" />
+        <span class="brand-name">Nova<span class="brand-accent">Stream</span></span>
+        <span class="admin-pill">Admin</span>
+      </a>
+      <a class="back-link" href="index.html">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="M11 18l-6-6 6-6"></path></svg>
+        <span>Back to videos</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h1>Referral Earnings</h1>
+      <p class="hero-sub">Views and earnings in US dollars for every referral link — live from <code>admin.json</code>.</p>
+      <p class="hero-updated" id="updated" hidden></p>
+    </section>
+
+    <!-- Today / This Week / All Time — everything below follows the active tab -->
+    <div class="tabs" id="tabs" role="tablist" aria-label="Earnings period">
+      <button class="tab active" type="button" role="tab" aria-selected="true" data-period="today">Today</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-period="week">This Week</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-period="total">All Time</button>
+    </div>
+
+    <section class="stats" id="stats" aria-live="polite" hidden>
+      <div class="stat-card">
+        <span class="stat-caption">Referral links</span>
+        <span class="stat-value" id="statCount">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-caption" id="statViewsCaption">Views · today</span>
+        <span class="stat-value" id="statViews">0</span>
+      </div>
+      <div class="stat-card accent">
+        <span class="stat-caption" id="statEarningsCaption">Earnings · today</span>
+        <span class="stat-value" id="statEarnings">$0.00</span>
+      </div>
+    </section>
+
+    <div class="col-head" id="colHead" hidden>
+      <span class="c-who">Name</span>
+      <span class="c-link">Referral link</span>
+      <span class="c-views">Views</span>
+      <span class="c-earning">Earnings</span>
+    </div>
+
+    <div id="skeleton" class="skel-wrap" aria-hidden="true">
+      <div class="skel-row"></div>
+      <div class="skel-row"></div>
+      <div class="skel-row"></div>
+      <div class="skel-row"></div>
+    </div>
+
+    <div id="errorState" class="state-box" hidden>
+      <div class="state-icon" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v5"></path><path d="M12 16.5v.5"></path><path d="M10.3 3.9 2.8 17a2 2 0 0 0 1.7 3h15a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path></svg>
+      </div>
+      <h2>Couldn't load admin data</h2>
+      <p>The file <code>admin.json</code> could not be fetched. Check your connection, then try again.</p>
+      <button id="retryBtn" class="btn btn-primary" type="button">Try again</button>
+    </div>
+
+    <div id="emptyState" class="state-box" hidden>
+      <div class="state-icon" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+      </div>
+      <h2>No referrals yet</h2>
+      <p>Add entries to the <code>referrals</code> array in <code>admin.json</code> and reload this page.</p>
+    </div>
+
+    <div id="refList" class="ref-list" hidden></div>
+
+    <p class="a-note">All numbers come straight from <code>admin.json</code> — edit views, earnings or add new referrals in that file, then reload.</p>
+
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
